@@ -199,8 +199,8 @@ export default function AboutPage() {
               textWrap: 'pretty',
             }}
           >
-            They are top 5% nationwide under Douglas Elliman, 5.0 across 74 Zillow reviews, and have
-            appeared on Million Dollar Listing LA. Mentioned once here, then moved on.
+            5.0 across 74 Zillow reviews under Douglas Elliman, and an appearance on Million Dollar
+            Listing LA. Mentioned once here, then moved on.
           </p>
         </div>
       </section>

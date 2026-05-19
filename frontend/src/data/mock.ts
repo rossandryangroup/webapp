@@ -26,32 +26,6 @@ export type Listing = {
 // + scripts/merge-listings.mjs, then porting the four active records here.
 export const LISTINGS: Listing[] = [
   {
-    slug: '2525-main-st-santa-monica',
-    addr: '2525 Main St',
-    hood: 'Santa Monica',
-    spec: 'Commercial · 23,000 sf · Art Deco landmark',
-    price: '$21.95M',
-    status: 'Active',
-    ph: 'ph-1',
-    image:
-      'https://imgproxy.elliman.com/DIBEJTU7F8sBJRZMoLTDBGKAQ1_RuFClW_Tu4B7kDYU/quality:100/plain/https%3A%2F%2Fmedia.elliman.com%2F43683da4-9e21-42ba-931b-c4030523cd6e.jpg',
-    images: [
-      'https://imgproxy.elliman.com/DIBEJTU7F8sBJRZMoLTDBGKAQ1_RuFClW_Tu4B7kDYU/quality:100/plain/https%3A%2F%2Fmedia.elliman.com%2F43683da4-9e21-42ba-931b-c4030523cd6e.jpg',
-      'https://imgproxy.elliman.com/truMBQgKLvdV5kFtXj6cm_livJlZPCaVwek1kGL1liw/quality:100/plain/https%3A%2F%2Fmedia.elliman.com%2F38e0ecb4-7788-41a1-abdf-fc86735abd8b.jpg',
-      'https://imgproxy.elliman.com/7iFIai8q0PVgM2kzh3UjSYT8ofj8ivSukpHHKLCTcFE/quality:100/plain/https%3A%2F%2Fmedia.elliman.com%2F22ebee0f-0b90-4b80-b752-11bd017b531a.jpg',
-      'https://imgproxy.elliman.com/tRsGhShRoxn0gL02b-ciZWZXcU6iaYXLmUtUrBiSsUM/quality:100/plain/https%3A%2F%2Fmedia.elliman.com%2F41a6776f-21a5-469b-880e-c4b3b1bd74f6.jpg',
-      'https://imgproxy.elliman.com/O2eAq9R_nLNIk9EXitu84A0IiLcipnWAuddQ7AD3vNE/quality:100/plain/https%3A%2F%2Fmedia.elliman.com%2F5a9db277-b918-4970-8497-6698e97ec872.jpg',
-    ],
-    beds: '',
-    baths: '',
-    sqft: '23,000 sf',
-    blurb1:
-      'Main on Main, in the heart of Santa Monica at Main Street and Ocean Park. Two blocks from the beach, a mile from the pier. A three-story Art Deco landmark accommodating approx. 23,000 rentable square feet with retail at grade.',
-    blurb2:
-      'The building has a roof deck above the penthouse, hardwood floors, and individual tenant-controlled HVAC throughout the offices. One of the most prestigious landmark buildings in Santa Monica, previously occupied by Neutrogena and AOL. Walkable to Urth Café and the Victorian.',
-    pullquote: 'An Art Deco landmark on Main Street, two blocks from the beach.',
-  },
-  {
     slug: '0-blueridge-dr-lake-arrowhead',
     addr: '0 Blueridge Dr',
     hood: 'Lake Arrowhead',
@@ -125,23 +99,6 @@ export const RECENT_COMPS_BY_SLUG: Record<
   string,
   Array<{ addr: string; close: string; beds: string; sqft: string; price: string }>
 > = {
-  '2525-main-st-santa-monica': [
-    { addr: '2268 30th St, Santa Monica', close: 'Aug 2021', beds: '', sqft: '', price: '$3.10M' },
-    {
-      addr: '612 S Catalina Ave, Redondo Beach',
-      close: 'Jul 2025',
-      beds: '',
-      sqft: '',
-      price: '$15.63M',
-    },
-    {
-      addr: '4850 San Feliciano Dr, Woodland Hills',
-      close: 'Oct 2025',
-      beds: '',
-      sqft: '',
-      price: '$2.35M',
-    },
-  ],
   '0-blueridge-dr-lake-arrowhead': [
     {
       addr: '4850 San Feliciano Dr, Woodland Hills',

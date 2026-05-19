@@ -419,9 +419,9 @@ export default function HomePage() {
             <Photo
               h={0}
               ph="ph-2"
-              src={EDITORIAL_IMAGES.santaMonicaInterior}
-              alt="Interior at 2525 Main, Santa Monica"
-              label="Interior · 2525 Main · Santa Monica"
+              src={EDITORIAL_IMAGES.greystone}
+              alt="Greystone Mansion, Beverly Hills"
+              label="Greystone · Beverly Hills"
               style={{ flex: '1 1 auto', minHeight: 200 }}
             />
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 3, flexShrink: 0 }}>
@@ -498,8 +498,8 @@ export default function HomePage() {
                 textWrap: 'pretty',
               }}
             >
-              Top 5% nationwide. 5.0 across 74 Zillow reviews. Featured on Million Dollar Listing
-              LA. We mention it here once and move on.
+              5.0 across 74 Zillow reviews. Featured on Million Dollar Listing LA. We mention it
+              here once and move on.
             </p>
             <Link
               href="/about"
