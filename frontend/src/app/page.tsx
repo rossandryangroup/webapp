@@ -109,50 +109,20 @@ export default function HomePage() {
           style={{ display: 'grid', gridTemplateColumns: '3fr 1fr', gap: 48, alignItems: 'start' }}
         >
           <div>
-            <div
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: 14,
-                marginBottom: 22,
-              }}
-            >
-              <Ey>Cover Feature</Ey>
-              <div style={{ height: 1, width: 80, background: 'var(--border)' }} />
-              <Ov>Beverly Hills · Evening light</Ov>
-            </div>
             <p
               style={{
                 fontFamily: 'var(--font-serif), serif',
-                fontSize: 16,
-                lineHeight: 1.82,
+                fontSize: 18,
+                lineHeight: 1.78,
                 color: 'var(--ink-soft)',
-                marginBottom: 22,
-                maxWidth: 540,
+                maxWidth: 580,
                 textWrap: 'pretty',
               }}
             >
-              Quiet streets hold their value in ways the listing sites don't really capture. The
-              lots are bigger, the neighbors stay longer, and the comps move slower in both
-              directions when the Fed gets loud. We've watched the same blocks south of Sunset trade
-              through three rate cycles now, and the pattern keeps showing up. The houses that stay
-              boring are the ones that compound.
+              Finding a home should feel personal. A real partner, the time to actually listen, the
+              right house instead of the next available one. That's how Ross and Ryan have worked in
+              LA for fifteen years, and it's how we still work today.
             </p>
-            <Link
-              href="/walkthrough/spring-2026-rate-environment"
-              style={{
-                fontFamily: 'var(--font-sans), sans-serif',
-                fontSize: 9,
-                fontWeight: 700,
-                letterSpacing: '.16em',
-                textTransform: 'uppercase',
-                color: 'var(--accent)',
-                borderBottom: '1px solid var(--accent)',
-                paddingBottom: 2,
-              }}
-            >
-              Read the piece →
-            </Link>
           </div>
 
           <div style={{ paddingTop: 4 }}>
