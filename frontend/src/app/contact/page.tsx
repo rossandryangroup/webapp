@@ -121,7 +121,7 @@ export default function ContactPage() {
                 }}
               >
                 <Image
-                  src={`/${p.img}-headshot.jpg`}
+                  src={`/${p.img}-headshot.webp`}
                   alt={p.name}
                   width={360}
                   height={480}
