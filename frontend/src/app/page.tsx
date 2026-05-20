@@ -79,7 +79,7 @@ export default function HomePage() {
                 margin: 0,
               }}
             >
-              Found. Not flipped.
+              The personalized way to find your dream home.
             </h1>
             <p
               style={{
@@ -92,7 +92,7 @@ export default function HomePage() {
                 textShadow: '0 1px 16px rgba(0,0,0,0.45)',
               }}
             >
-              A boutique agency for people who&apos;d rather know their agent than be marketed to.
+              A boutique LA agency who gets to know you first.
             </p>
           </div>
         </div>
