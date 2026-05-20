@@ -26,30 +26,30 @@ export type Listing = {
 // + scripts/merge-listings.mjs, then porting the four active records here.
 export const LISTINGS: Listing[] = [
   {
-    slug: '2525-main-st-santa-monica',
-    addr: '2525 Main St',
-    hood: 'Santa Monica',
-    spec: 'Commercial · 23,000 sf · Art Deco landmark',
-    price: '$21.95M',
+    slug: '208-columbia-pl-echo-park',
+    addr: '208 Columbia Pl',
+    hood: 'Echo Park',
+    spec: '2 bd · 1 ba · 1,364 sf · Duplex',
+    price: '$550K',
     status: 'Active',
     ph: 'ph-1',
     image:
-      'https://imgproxy.elliman.com/DIBEJTU7F8sBJRZMoLTDBGKAQ1_RuFClW_Tu4B7kDYU/quality:100/plain/https%3A%2F%2Fmedia.elliman.com%2F43683da4-9e21-42ba-931b-c4030523cd6e.jpg',
+      'https://imgproxy.elliman.com/U7Q41iIhkr83wNKEVXIhGpqPOZIH0Lt-J32_pYAGA88/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_c799d1aa-b44d-4f16-8049-404e351f9b74.jpg',
     images: [
-      'https://imgproxy.elliman.com/DIBEJTU7F8sBJRZMoLTDBGKAQ1_RuFClW_Tu4B7kDYU/quality:100/plain/https%3A%2F%2Fmedia.elliman.com%2F43683da4-9e21-42ba-931b-c4030523cd6e.jpg',
-      'https://imgproxy.elliman.com/truMBQgKLvdV5kFtXj6cm_livJlZPCaVwek1kGL1liw/quality:100/plain/https%3A%2F%2Fmedia.elliman.com%2F38e0ecb4-7788-41a1-abdf-fc86735abd8b.jpg',
-      'https://imgproxy.elliman.com/7iFIai8q0PVgM2kzh3UjSYT8ofj8ivSukpHHKLCTcFE/quality:100/plain/https%3A%2F%2Fmedia.elliman.com%2F22ebee0f-0b90-4b80-b752-11bd017b531a.jpg',
-      'https://imgproxy.elliman.com/tRsGhShRoxn0gL02b-ciZWZXcU6iaYXLmUtUrBiSsUM/quality:100/plain/https%3A%2F%2Fmedia.elliman.com%2F41a6776f-21a5-469b-880e-c4b3b1bd74f6.jpg',
-      'https://imgproxy.elliman.com/O2eAq9R_nLNIk9EXitu84A0IiLcipnWAuddQ7AD3vNE/quality:100/plain/https%3A%2F%2Fmedia.elliman.com%2F5a9db277-b918-4970-8497-6698e97ec872.jpg',
+      'https://imgproxy.elliman.com/U7Q41iIhkr83wNKEVXIhGpqPOZIH0Lt-J32_pYAGA88/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_c799d1aa-b44d-4f16-8049-404e351f9b74.jpg',
+      'https://imgproxy.elliman.com/E_2QxBFtbpQYKM9L7Cdp4MZf63eSaMr8RPAfvI5K1mM/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_52000912-9085-427e-b937-7a688ad3c34c.jpg',
+      'https://imgproxy.elliman.com/kKaADi1R12ItNiCEdiEmu-SUYBzg-b-HLpriCNVzOAg/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_73cf99c4-9dea-4efe-b58a-709a425a2ad7.jpg',
+      'https://imgproxy.elliman.com/MgYJke57G7tv2QRljMy5i9HRhQxYWnDfCAoYK4aXouo/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_5e50b2df-d724-4e59-8e9d-e973e5b00394.jpg',
+      'https://imgproxy.elliman.com/6HeFEp89lGODSKzoN44xoHdAZTYaQaeIMXrlAvlkCkI/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_b967533c-cd5a-4d18-802c-d60bc1b857bf.jpg',
     ],
-    beds: '',
-    baths: '',
-    sqft: '23,000 sf',
+    beds: '2',
+    baths: '1',
+    sqft: '1,364 sf',
     blurb1:
-      'Main on Main, in the heart of Santa Monica at Main Street and Ocean Park. Two blocks from the beach, a mile from the pier. A three-story Art Deco landmark accommodating approx. 23,000 rentable square feet with retail at grade.',
+      'A 1924 East Coast style duplex in the Historic Belmont Square district of Echo Park, on a pedestrian-only walk street. Designed by David Julius Witmer. Charming row homes, lush gardens, and a private courtyard in the spirit of the historic garden apartments. Rare to find in the heart of the city.',
     blurb2:
-      'The building has a roof deck above the penthouse, hardwood floors, and individual tenant-controlled HVAC throughout the offices. One of the most prestigious landmark buildings in Santa Monica, previously occupied by Neutrogena and AOL. Walkable to Urth Café and the Victorian.',
-    pullquote: 'An Art Deco landmark on Main Street, two blocks from the beach.',
+      'The duplex at 208 and 210 Columbia is two units, each with one bedroom and one bath, ready for a full renovation. Separate utility meters, low-maintenance lot, classic duplex layout. Minutes from DTLA, Silver Lake, and Historic Filipinotown. The kind of project where a careful rebuild lands as a real piece of LA architecture again.',
+    pullquote: 'A 1924 duplex on a hidden walk street in Echo Park.',
   },
   {
     slug: '0-blueridge-dr-lake-arrowhead',
@@ -87,32 +87,6 @@ export const LISTINGS: Listing[] = [
       "Moments from Cedars Ridge, Millpond, SkyPark, and Lake Arrowhead Village. Bought separately, this is the smaller, lower-price entry into the ridge. Bought with Blueridge, it's a single 39.8-acre estate site with no neighbor between the two builds.",
     pullquote: 'Adjacent ridgeline parcels. Build one estate or two.',
   },
-  {
-    slug: '208-columbia-pl-echo-park',
-    addr: '208 Columbia Pl',
-    hood: 'Echo Park',
-    spec: '2 bd · 1 ba · 1,364 sf · Duplex',
-    price: '$550K',
-    status: 'Active',
-    ph: 'ph-1',
-    image:
-      'https://imgproxy.elliman.com/U7Q41iIhkr83wNKEVXIhGpqPOZIH0Lt-J32_pYAGA88/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_c799d1aa-b44d-4f16-8049-404e351f9b74.jpg',
-    images: [
-      'https://imgproxy.elliman.com/U7Q41iIhkr83wNKEVXIhGpqPOZIH0Lt-J32_pYAGA88/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_c799d1aa-b44d-4f16-8049-404e351f9b74.jpg',
-      'https://imgproxy.elliman.com/E_2QxBFtbpQYKM9L7Cdp4MZf63eSaMr8RPAfvI5K1mM/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_52000912-9085-427e-b937-7a688ad3c34c.jpg',
-      'https://imgproxy.elliman.com/kKaADi1R12ItNiCEdiEmu-SUYBzg-b-HLpriCNVzOAg/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_73cf99c4-9dea-4efe-b58a-709a425a2ad7.jpg',
-      'https://imgproxy.elliman.com/MgYJke57G7tv2QRljMy5i9HRhQxYWnDfCAoYK4aXouo/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_5e50b2df-d724-4e59-8e9d-e973e5b00394.jpg',
-      'https://imgproxy.elliman.com/6HeFEp89lGODSKzoN44xoHdAZTYaQaeIMXrlAvlkCkI/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_b967533c-cd5a-4d18-802c-d60bc1b857bf.jpg',
-    ],
-    beds: '2',
-    baths: '1',
-    sqft: '1,364 sf',
-    blurb1:
-      'A 1924 East Coast style duplex in the Historic Belmont Square district of Echo Park, on a pedestrian-only walk street. Designed by David Julius Witmer. Charming row homes, lush gardens, and a private courtyard in the spirit of the historic garden apartments. Rare to find in the heart of the city.',
-    blurb2:
-      'The duplex at 208 and 210 Columbia is two units, each with one bedroom and one bath, ready for a full renovation. Separate utility meters, low-maintenance lot, classic duplex layout. Minutes from DTLA, Silver Lake, and Historic Filipinotown. The kind of project where a careful rebuild lands as a real piece of LA architecture again.',
-    pullquote: 'A 1924 duplex on a hidden walk street in Echo Park.',
-  },
 ];
 
 export const NEIGHBORHOODS = ['All', 'Santa Monica', 'Lake Arrowhead', 'Echo Park'];
@@ -125,23 +99,6 @@ export const RECENT_COMPS_BY_SLUG: Record<
   string,
   Array<{ addr: string; close: string; beds: string; sqft: string; price: string }>
 > = {
-  '2525-main-st-santa-monica': [
-    { addr: '2268 30th St, Santa Monica', close: 'Aug 2021', beds: '', sqft: '', price: '$3.10M' },
-    {
-      addr: '612 S Catalina Ave, Redondo Beach',
-      close: 'Jul 2025',
-      beds: '',
-      sqft: '',
-      price: '$15.63M',
-    },
-    {
-      addr: '4850 San Feliciano Dr, Woodland Hills',
-      close: 'Oct 2025',
-      beds: '',
-      sqft: '',
-      price: '$2.35M',
-    },
-  ],
   '0-blueridge-dr-lake-arrowhead': [
     {
       addr: '4850 San Feliciano Dr, Woodland Hills',
@@ -255,8 +212,6 @@ const IMG = {
   marinaSouth:
     'https://upload.wikimedia.org/wikipedia/commons/e/e9/Marina_Del_Rey_Looking_South.jpg',
 } as const;
-
-export const EDITORIAL_IMAGES = IMG;
 
 export const WALKTHROUGH: WalkthroughEntry[] = [
   {
