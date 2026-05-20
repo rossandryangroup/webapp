@@ -28,7 +28,7 @@ const COLUMNS: Array<{ label: string; items: Item[] }> = [
 export function Footer() {
   const { theme } = useTheme();
   const monogramSrc =
-    theme === 'light' ? '/logo/rrg-monogram-light.png' : '/logo/rrg-monogram-dark.png';
+    theme === 'light' ? '/logo/rrg-monogram-light.webp' : '/logo/rrg-monogram-dark.webp';
   return (
     <footer style={{ background: 'var(--footer-bg)', transition: 'background .3s' }}>
       <div

@@ -103,7 +103,7 @@ export default function AboutPage() {
         }}
       >
         <Image
-          src="/hutton-garage.jpg"
+          src="/hutton-garage.webp"
           alt=""
           fill
           priority
