@@ -50,7 +50,7 @@ const LINKS: Array<[string, string]> = [
 export function Nav({ current = '' }: { current?: string }) {
   const { theme, toggle } = useTheme();
   const monogramSrc =
-    theme === 'light' ? '/logo/rrg-monogram-light.png' : '/logo/rrg-monogram-dark.png';
+    theme === 'light' ? '/logo/rrg-monogram-light.webp' : '/logo/rrg-monogram-dark.webp';
 
   return (
     <header

@@ -37,7 +37,7 @@ export default function HomePage() {
         }}
       >
         <Image
-          src="/beverly-hills-palms.jpg"
+          src="/beverly-hills-palms.webp"
           alt=""
           fill
           priority
@@ -418,7 +418,7 @@ export default function HomePage() {
           >
             <div>
               <Image
-                src="/ross-headshot.jpg"
+                src="/ross-headshot.webp"
                 alt="Ross Groefsema"
                 width={600}
                 height={800}
@@ -449,7 +449,7 @@ export default function HomePage() {
             </div>
             <div style={{ paddingTop: 40 }}>
               <Image
-                src="/ryan-headshot.jpg"
+                src="/ryan-headshot.webp"
                 alt="Ryan Hirsh"
                 width={600}
                 height={800}

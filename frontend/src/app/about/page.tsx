@@ -103,7 +103,7 @@ export default function AboutPage() {
         }}
       >
         <Image
-          src="/hutton-garage.jpg"
+          src="/hutton-garage.webp"
           alt=""
           fill
           priority
@@ -343,7 +343,7 @@ export default function AboutPage() {
               </div>
               <div style={{ order: i % 2 === 0 ? 2 : 1 }}>
                 <Image
-                  src={`/${p.img}-headshot.jpg`}
+                  src={`/${p.img}-headshot.webp`}
                   alt={p.name}
                   width={600}
                   height={800}

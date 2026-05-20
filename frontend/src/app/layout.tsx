@@ -74,7 +74,7 @@ const organizationJsonLd = {
   name: 'Ross & Ryan Group',
   alternateName: 'RRG',
   url: SITE,
-  logo: `${SITE}/logo/rrg-monogram-dark.png`,
+  logo: `${SITE}/logo/rrg-monogram-dark.webp`,
   image: `${SITE}/og-home.jpg`,
   description: DESCRIPTION,
   address: {

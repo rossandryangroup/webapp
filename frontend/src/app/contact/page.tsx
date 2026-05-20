@@ -52,7 +52,7 @@ export default function ContactPage() {
         }}
       >
         <Image
-          src="/beverly-hills-sign.jpg"
+          src="/beverly-hills-sign.webp"
           alt="Beverly Hills sign in Beverly Gardens Park"
           fill
           priority
@@ -121,7 +121,7 @@ export default function ContactPage() {
                 }}
               >
                 <Image
-                  src={`/${p.img}-headshot.jpg`}
+                  src={`/${p.img}-headshot.webp`}
                   alt={p.name}
                   width={360}
                   height={480}
