@@ -26,6 +26,32 @@ export type Listing = {
 // + scripts/merge-listings.mjs, then porting the four active records here.
 export const LISTINGS: Listing[] = [
   {
+    slug: '208-columbia-pl-echo-park',
+    addr: '208 Columbia Pl',
+    hood: 'Echo Park',
+    spec: '2 bd · 1 ba · 1,364 sf · Duplex',
+    price: '$550K',
+    status: 'Active',
+    ph: 'ph-1',
+    image:
+      'https://imgproxy.elliman.com/U7Q41iIhkr83wNKEVXIhGpqPOZIH0Lt-J32_pYAGA88/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_c799d1aa-b44d-4f16-8049-404e351f9b74.jpg',
+    images: [
+      'https://imgproxy.elliman.com/U7Q41iIhkr83wNKEVXIhGpqPOZIH0Lt-J32_pYAGA88/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_c799d1aa-b44d-4f16-8049-404e351f9b74.jpg',
+      'https://imgproxy.elliman.com/E_2QxBFtbpQYKM9L7Cdp4MZf63eSaMr8RPAfvI5K1mM/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_52000912-9085-427e-b937-7a688ad3c34c.jpg',
+      'https://imgproxy.elliman.com/kKaADi1R12ItNiCEdiEmu-SUYBzg-b-HLpriCNVzOAg/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_73cf99c4-9dea-4efe-b58a-709a425a2ad7.jpg',
+      'https://imgproxy.elliman.com/MgYJke57G7tv2QRljMy5i9HRhQxYWnDfCAoYK4aXouo/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_5e50b2df-d724-4e59-8e9d-e973e5b00394.jpg',
+      'https://imgproxy.elliman.com/6HeFEp89lGODSKzoN44xoHdAZTYaQaeIMXrlAvlkCkI/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_b967533c-cd5a-4d18-802c-d60bc1b857bf.jpg',
+    ],
+    beds: '2',
+    baths: '1',
+    sqft: '1,364 sf',
+    blurb1:
+      'A 1924 East Coast style duplex in the Historic Belmont Square district of Echo Park, on a pedestrian-only walk street. Designed by David Julius Witmer. Charming row homes, lush gardens, and a private courtyard in the spirit of the historic garden apartments. Rare to find in the heart of the city.',
+    blurb2:
+      'The duplex at 208 and 210 Columbia is two units, each with one bedroom and one bath, ready for a full renovation. Separate utility meters, low-maintenance lot, classic duplex layout. Minutes from DTLA, Silver Lake, and Historic Filipinotown. The kind of project where a careful rebuild lands as a real piece of LA architecture again.',
+    pullquote: 'A 1924 duplex on a hidden walk street in Echo Park.',
+  },
+  {
     slug: '0-blueridge-dr-lake-arrowhead',
     addr: '0 Blueridge Dr',
     hood: 'Lake Arrowhead',
@@ -60,32 +86,6 @@ export const LISTINGS: Listing[] = [
     blurb2:
       "Moments from Cedars Ridge, Millpond, SkyPark, and Lake Arrowhead Village. Bought separately, this is the smaller, lower-price entry into the ridge. Bought with Blueridge, it's a single 39.8-acre estate site with no neighbor between the two builds.",
     pullquote: 'Adjacent ridgeline parcels. Build one estate or two.',
-  },
-  {
-    slug: '208-columbia-pl-echo-park',
-    addr: '208 Columbia Pl',
-    hood: 'Echo Park',
-    spec: '2 bd · 1 ba · 1,364 sf · Duplex',
-    price: '$550K',
-    status: 'Active',
-    ph: 'ph-1',
-    image:
-      'https://imgproxy.elliman.com/U7Q41iIhkr83wNKEVXIhGpqPOZIH0Lt-J32_pYAGA88/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_c799d1aa-b44d-4f16-8049-404e351f9b74.jpg',
-    images: [
-      'https://imgproxy.elliman.com/U7Q41iIhkr83wNKEVXIhGpqPOZIH0Lt-J32_pYAGA88/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_c799d1aa-b44d-4f16-8049-404e351f9b74.jpg',
-      'https://imgproxy.elliman.com/E_2QxBFtbpQYKM9L7Cdp4MZf63eSaMr8RPAfvI5K1mM/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_52000912-9085-427e-b937-7a688ad3c34c.jpg',
-      'https://imgproxy.elliman.com/kKaADi1R12ItNiCEdiEmu-SUYBzg-b-HLpriCNVzOAg/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_73cf99c4-9dea-4efe-b58a-709a425a2ad7.jpg',
-      'https://imgproxy.elliman.com/MgYJke57G7tv2QRljMy5i9HRhQxYWnDfCAoYK4aXouo/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_5e50b2df-d724-4e59-8e9d-e973e5b00394.jpg',
-      'https://imgproxy.elliman.com/6HeFEp89lGODSKzoN44xoHdAZTYaQaeIMXrlAvlkCkI/quality:100/plain/https%3A%2F%2Fmediaservice.themls.com%2Flarge%2F25622077%2F25622077_b967533c-cd5a-4d18-802c-d60bc1b857bf.jpg',
-    ],
-    beds: '2',
-    baths: '1',
-    sqft: '1,364 sf',
-    blurb1:
-      'A 1924 East Coast style duplex in the Historic Belmont Square district of Echo Park, on a pedestrian-only walk street. Designed by David Julius Witmer. Charming row homes, lush gardens, and a private courtyard in the spirit of the historic garden apartments. Rare to find in the heart of the city.',
-    blurb2:
-      'The duplex at 208 and 210 Columbia is two units, each with one bedroom and one bath, ready for a full renovation. Separate utility meters, low-maintenance lot, classic duplex layout. Minutes from DTLA, Silver Lake, and Historic Filipinotown. The kind of project where a careful rebuild lands as a real piece of LA architecture again.',
-    pullquote: 'A 1924 duplex on a hidden walk street in Echo Park.',
   },
 ];
 

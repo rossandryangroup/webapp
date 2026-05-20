@@ -79,8 +79,21 @@ export default function HomePage() {
                 margin: 0,
               }}
             >
-              A house on a quiet street is still the best investment in Los Angeles.
+              Found. Not flipped.
             </h1>
+            <p
+              style={{
+                fontFamily: 'var(--font-serif), serif',
+                fontSize: 'clamp(1.05rem, 1.6vw, 1.35rem)',
+                lineHeight: 1.45,
+                color: '#fff',
+                marginTop: 18,
+                maxWidth: 640,
+                textShadow: '0 1px 16px rgba(0,0,0,0.45)',
+              }}
+            >
+              A boutique agency for people who&apos;d rather know their agent than be marketed to.
+            </p>
           </div>
         </div>
       </section>
