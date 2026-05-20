@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { Footer } from '../components/Footer';
 import { Nav } from '../components/Nav';
 import { Ey, Ov, Photo, Rule } from '../components/Primitives';
-import { EDITORIAL_IMAGES, LISTINGS, WALKTHROUGH } from '../data/mock';
+import { LISTINGS, WALKTHROUGH } from '../data/mock';
 
 const SIDEBAR_SLUGS = [
   'spring-2026-rate-environment',
@@ -117,12 +117,30 @@ export default function HomePage() {
                 color: 'var(--ink-soft)',
                 maxWidth: 580,
                 textWrap: 'pretty',
+                marginBottom: 30,
               }}
             >
-              Finding a home should feel personal. A real partner, the time to actually listen, the
-              right house instead of the next available one. That's how Ross and Ryan have worked in
-              LA for fifteen years, and it's how we still work today.
+              Ross and Ryan have spent fifteen years figuring out that the house someone ends up
+              loving is almost never the one they described on the first call. So we take our time
+              on the front end. The rest tends to sort itself out.
             </p>
+            <Link
+              href="/contact#contact-form"
+              style={{
+                fontFamily: 'var(--font-sans), sans-serif',
+                fontSize: 9,
+                fontWeight: 700,
+                letterSpacing: '.14em',
+                textTransform: 'uppercase',
+                background: 'var(--ink)',
+                color: 'var(--bg)',
+                padding: '13px 26px',
+                display: 'inline-block',
+                borderRadius: 1,
+              }}
+            >
+              Schedule a conversation
+            </Link>
           </div>
 
           <div style={{ paddingTop: 4 }}>
@@ -315,114 +333,6 @@ export default function HomePage() {
                 </div>
               </Link>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CTA Band */}
-      <section
-        style={{
-          background: 'var(--bg-alt)',
-          borderTop: '1px solid var(--border)',
-          borderBottom: '1px solid var(--border)',
-        }}
-      >
-        <div
-          className="grid-collapse section-pad"
-          style={{
-            maxWidth: 1320,
-            margin: '0 auto',
-            padding: '0 40px',
-            display: 'grid',
-            gridTemplateColumns: '1fr 1fr',
-            alignItems: 'stretch',
-            minHeight: 480,
-          }}
-        >
-          <div
-            style={{
-              padding: '80px 72px 80px 0',
-              display: 'flex',
-              flexDirection: 'column',
-              justifyContent: 'center',
-            }}
-          >
-            <Rule accent style={{ width: 48, marginBottom: 18 }} />
-            <Ey style={{ marginBottom: 18 }}>Work with us</Ey>
-            <h2
-              style={{
-                fontFamily: 'var(--font-serif), serif',
-                fontSize: 36,
-                fontWeight: 500,
-                lineHeight: 1.18,
-                letterSpacing: '-.02em',
-                color: 'var(--ink)',
-                textWrap: 'pretty',
-                marginBottom: 22,
-                maxWidth: 380,
-              }}
-            >
-              Considering a move? Let's have a real conversation first.
-            </h2>
-            <p
-              style={{
-                fontFamily: 'var(--font-serif), serif',
-                fontSize: 15,
-                lineHeight: 1.85,
-                color: 'var(--ink-soft)',
-                marginBottom: 36,
-                textWrap: 'pretty',
-                maxWidth: 340,
-              }}
-            >
-              We keep the client list small on purpose. Fifteen years in, we've learned the only
-              answer worth giving is the honest one, and it doesn't change with the price tag. Same
-              conversation at $900K as at $12M.
-            </p>
-            <Link
-              href="/contact#contact-form"
-              style={{
-                fontFamily: 'var(--font-sans), sans-serif',
-                fontSize: 9,
-                fontWeight: 700,
-                letterSpacing: '.14em',
-                textTransform: 'uppercase',
-                background: 'var(--ink)',
-                color: 'var(--bg)',
-                padding: '13px 26px',
-                display: 'inline-block',
-                alignSelf: 'flex-start',
-                borderRadius: 1,
-              }}
-            >
-              Schedule a conversation
-            </Link>
-          </div>
-          <div style={{ padding: '40px 0', display: 'flex', flexDirection: 'column', gap: 3 }}>
-            <Photo
-              h={0}
-              ph="ph-2"
-              src={EDITORIAL_IMAGES.greystone}
-              alt="Greystone Mansion, Beverly Hills"
-              label="Greystone · Beverly Hills"
-              style={{ flex: '1 1 auto', minHeight: 200 }}
-            />
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 3, flexShrink: 0 }}>
-              <Photo
-                h={160}
-                ph="ph-1"
-                src={EDITORIAL_IMAGES.ridgeline3}
-                alt="Lake Arrowhead ridge"
-                label="Exterior · Lake Arrowhead"
-              />
-              <Photo
-                h={160}
-                ph="ph-3"
-                src={EDITORIAL_IMAGES.santaMonicaCorner}
-                alt="Art Deco corner detail, Santa Monica"
-                label="Detail · Santa Monica"
-              />
-            </div>
           </div>
         </div>
       </section>

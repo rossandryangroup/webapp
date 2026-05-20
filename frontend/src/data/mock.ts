@@ -213,8 +213,6 @@ const IMG = {
     'https://upload.wikimedia.org/wikipedia/commons/e/e9/Marina_Del_Rey_Looking_South.jpg',
 } as const;
 
-export const EDITORIAL_IMAGES = IMG;
-
 export const WALKTHROUGH: WalkthroughEntry[] = [
   {
     slug: 'spring-2026-rate-environment',
