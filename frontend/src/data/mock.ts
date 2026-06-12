@@ -26,6 +26,38 @@ export type Listing = {
 // + scripts/merge-listings.mjs, then porting the four active records here.
 export const LISTINGS: Listing[] = [
   {
+    slug: '12438-short-ave-4-del-rey',
+    addr: '12438 Short Ave #4',
+    hood: 'Del Rey',
+    spec: '3 bd · 4 ba · 1,963 sf · Loft condo',
+    price: '$879K',
+    status: 'Active',
+    ph: 'ph-1',
+    image:
+      'https://photos.zillowstatic.com/fp/19c25593873562956ce5596520828a89-uncropped_scaled_within_1536_1152.jpg',
+    images: [
+      'https://photos.zillowstatic.com/fp/19c25593873562956ce5596520828a89-uncropped_scaled_within_1536_1152.jpg',
+      'https://photos.zillowstatic.com/fp/a19a3ee0908922c81995f102e0270048-uncropped_scaled_within_1536_1152.jpg',
+      'https://photos.zillowstatic.com/fp/ac891f28767fdc861644c1623c51bcd5-uncropped_scaled_within_1536_1152.jpg',
+      'https://photos.zillowstatic.com/fp/71abec0441918f4a32f79870e7570597-uncropped_scaled_within_1536_1152.jpg',
+      'https://photos.zillowstatic.com/fp/a8d982c2829c485081ebde191fb9efaa-uncropped_scaled_within_1536_1152.jpg',
+      'https://photos.zillowstatic.com/fp/0260de6e5730fd29c3c994bf6bd53e13-uncropped_scaled_within_1536_1152.jpg',
+      'https://photos.zillowstatic.com/fp/e85d8d086786c582059b95401f977095-uncropped_scaled_within_1536_1152.jpg',
+      'https://photos.zillowstatic.com/fp/c53331a22abe852abf2aa206f40a29f8-uncropped_scaled_within_1536_1152.jpg',
+      'https://photos.zillowstatic.com/fp/1033ff1d893dea120cbdc493d99797de-uncropped_scaled_within_1536_1152.jpg',
+      'https://photos.zillowstatic.com/fp/4897d21ea495c1b985195e0a7a5b78ca-uncropped_scaled_within_1536_1152.jpg',
+    ],
+    beds: '3',
+    baths: '4',
+    sqft: '1,963 sf',
+    blurb1:
+      'A loft-style condo in Del Rey, between Culver City and the Westside beaches. The main residence holds two bedrooms plus a flexible loft that can read as office, guest room, or third bedroom. Soaring ceilings, expansive living areas, and a private rooftop with panoramic views.',
+    blurb2:
+      'A separate guest unit with its own private entrance and meter sits below the main residence, set up for income, multigenerational living, or long-stay guests. Small building, low HOA, and a rare layout in a neighborhood where most inventory is single-family. Quick reach to Marina del Rey, Culver, and Venice.',
+    pullquote:
+      'A loft with a private rooftop and a guest unit. Del Rey, between Culver and the beach.',
+  },
+  {
     slug: '208-columbia-pl-echo-park',
     addr: '208 Columbia Pl',
     hood: 'Echo Park',
@@ -89,7 +121,7 @@ export const LISTINGS: Listing[] = [
   },
 ];
 
-export const NEIGHBORHOODS = ['All', 'Santa Monica', 'Lake Arrowhead', 'Echo Park'];
+export const NEIGHBORHOODS = ['All', 'Santa Monica', 'Del Rey', 'Lake Arrowhead', 'Echo Park'];
 
 // Recent comps surfaced on each property detail page. Pulled from Ross's Zillow past-sales
 // history (scripts/merge-listings.mjs > content/listings/listings.json > .sold), filtered to
@@ -99,6 +131,29 @@ export const RECENT_COMPS_BY_SLUG: Record<
   string,
   Array<{ addr: string; close: string; beds: string; sqft: string; price: string }>
 > = {
+  '12438-short-ave-4-del-rey': [
+    {
+      addr: '12438 Short Ave #2, Los Angeles',
+      close: 'May 2026',
+      beds: '3 / 4',
+      sqft: '2,366',
+      price: '$1.127M',
+    },
+    {
+      addr: '650 Rose Ave #4, Venice',
+      close: 'Nov 2022',
+      beds: '4 / 3',
+      sqft: '2,070',
+      price: '$1.625M',
+    },
+    {
+      addr: '4920 McConnell Ave, Los Angeles',
+      close: 'Aug 2021',
+      beds: '3 / 3',
+      sqft: '1,608',
+      price: '$1.15M',
+    },
+  ],
   '0-blueridge-dr-lake-arrowhead': [
     {
       addr: '4850 San Feliciano Dr, Woodland Hills',

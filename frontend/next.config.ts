@@ -14,6 +14,7 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'imgproxy.elliman.com' },
       { protocol: 'https', hostname: 'media.elliman.com' },
       { protocol: 'https', hostname: 'mediaservice.themls.com' },
+      { protocol: 'https', hostname: 'photos.zillowstatic.com' },
       { protocol: 'https', hostname: 'upload.wikimedia.org' },
     ],
   },
